@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Animation</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-white">
+
+<!-- HERO SECTION -->
+<section class="relative overflow-hidden">
+
+  <!-- Background -->
+  <div class="absolute inset-0 bg-gradient-to-r from-cyan-400 to-sky-500"></div>
+
+<!-- PERFECT BOTTOM CURVE -->
+<svg
+  class="absolute bottom-0 left-0 w-full"
+  viewBox="0 0 1440 220"
+  preserveAspectRatio="none"
+>
+  <path
+    fill="white"
+    d="
+      M0,100
+      Q360,170 720,170
+      Q1080,200 1440,100
+      L1440,220
+      L0,220
+      Z
+    "
+  />
+</svg>
+
+
+  <!-- Content -->
+  <div class="relative max-w-7xl mx-auto px-6 py-12">
+
+    <!-- NAVBAR -->
+    <nav class="flex justify-between items-center text-white">
+      <div class="flex items-center gap-2">
+        <img src="logo.png" class="h-10" alt="Logo">
+      </div>
+
+      <ul class="hidden md:flex gap-8 font-medium">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Why Us</a></li>
+        <li><a href="#">Services</a></li>
+      </ul>
+
+      <button class="bg-white text-sky-600 px-5 py-2 rounded-full font-semibold">
+        Customer Login
+      </button>
+    </nav>
+
+    <!-- HERO GRID -->
+    <div class="grid md:grid-cols-2 items-center gap-10 mt-20">
+
+      <!-- TEXT -->
+      <div class="text-white">
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+          Cold Chain Service now <br>
+          just a Click away
+        </h1>
+
+        <p class="mt-6 text-lg max-w-md">
+          We provide a Plug n Play model for temperature-sensitive products,
+          empowering our customers with the essential tools to expand their
+          business while ensuring preservation and transportation of goods.
+        </p>
+
+        <div class="mt-8 flex gap-4">
+          <button class="bg-white text-sky-600 px-6 py-3 rounded-full font-semibold">
+            Get Started
+          </button>
+
+          <button class="border border-white px-6 py-3 rounded-full">
+            Learn More
+          </button>
+        </div>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="flex justify-center">
+        <img src="truck.png" alt="Truck" class="w-[500px] drop-shadow-2xl">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</body>
+</html>

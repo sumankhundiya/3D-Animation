@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Animation</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        .soda {
+            background:
+                var(--url) var(--left, 0px),
+                url(asset/mockup.png) 0 0;
+            background-size: auto 100%;
+            aspect-ratio: 1/2;
+            mask-image: url(asset/mockup.png);
+            mask-size: auto 100%;
+            background-blend-mode: multiply;
+            transition: 0.8s;
+        }
+
+        .bg1 {
+            --url: url(asset/bg.png);
+        }
+
+        .bg2 {
+            --url: url(asset/bg2.png);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen text-[#1E1E1E] bg-[#CDCDCD] overflow-x-hidden">
+    <header class="max-w-[1200px] w-full mx-auto pt-[50px] flex justify-between  h-0">
+
+        <div class="left">
+            <h1 class="text-[10vw] font-bold leading-[0.8]">CSS ONLY</h1>
+        </div>
+
+        <div class="text-right flex flex-col gap-2.5 md:w-auto w-full">
+            <h3 class="text-[3vw] font-bold">LUN DEV</h3>
+
+            <div class="flex justify-between items-center">
+                <p>Design By</p>
+                <p class="font-medium">Lun Dev</p>
+            </div>
+
+            <div class="flex justify-between items-center">
+                <p>Code By</p>
+                <p class="font-medium">Lun Dev</p>
+            </div>
+
+            <img src="asset/code.png" class="w-[250px] hidden md:block">
+        </div>
+    </header>
+
+    <section class="banner relative h-screen overflow-hidden mt-[-50px]
+         [&:has(.product:hover)_img:nth-child(1)]:translate-y-[50px]
+         [&:has(.product:hover)_img:nth-child(2)]:translate-x-[-100px]
+         [&:has(.product:hover)_img:nth-child(2)]:translate-y-[100px]
+         [&:has(.product:hover)_img:nth-child(3)]:translate-x-[100px]
+         [&:has(.product:hover)_img:nth-child(3)]:translate-y-[100px]">
+        <div class="product absolute bottom-0 left-[50%] -translate-x-[50%] bottom-[170px] w-[300px] z-20 transition-all duration-[900ms]
+    hover:bottom-[250px]">
+            <div
+                class="soda absolute bottom-0 left-[50%] -translate-x-[50%] w-[250px] hover:opacity-0 --left-[0px]hover:[--left:500px] bg1">
+            </div>
+            <div
+                class="soda absolute bottom-0 left-[50%] -translate-x-[50%] w-[250px] opacity-0 hover:opacity-100 hover:[--left:500px] bg2">
+            </div>
+        </div>
+
+        <div class="rock absolute inset-0 ">
+            <img src="asset/rock1.png"
+                class="absolute h-[170px] left-[35%] bottom-[30px] z-10 transition-all duration-700">
+
+            <img src="asset/rock2.png" class="absolute h-[50%] left-0 bottom-0 transition-all duration-700">
+
+            <img src="asset/rock3.png"
+                class="absolute h-full right-0 bottom-[-100px] -rotate-[25deg] transition-all duration-700">
+        </div>
+
+
+    </section>
+</body>
+
+</html>
